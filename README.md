@@ -235,11 +235,12 @@ Data Analytics | Power BI | SQL | Python | Excel
 **Thank you for visiting this project!**
 
 # Screenshots of the project is given below:
-<img width="1366" height="768" alt="Screenshot (573)" src="https://github.com/user-attachments/assets/c8effec0-8725-4bcd-8495-4c527601d7e0" />
-<img width="1366" height="768" alt="Screenshot (574)" src="https://github.com/user-attachments/assets/ccb2368d-41b2-41c5-9fdd-dab5652932ae" />
-<img width="1366" height="768" alt="Screenshot (575)" src="https://github.com/user-attachments/assets/996b6d05-e5ff-45f5-89a2-59f124b6a111" />
-<img width="1366" height="768" alt="Screenshot (576)" src="https://github.com/user-attachments/assets/8bfd88f2-c93f-4d22-8850-d51c6268948b" />
-<img width="1366" height="768" alt="Screenshot (577)" src="https://github.com/user-attachments/assets/a9e05c21-9ca4-4bb3-8b61-338273b3ed09" />
+<img width="985" height="549" alt="Screenshot (634)" src="https://github.com/user-attachments/assets/21d927bf-a63e-47d4-bf91-2cae0967e6fa" />
+<img width="988" height="554" alt="Screenshot (635)" src="https://github.com/user-attachments/assets/36114cf1-a623-40fa-bd0b-67037b1dcc37" />
+<img width="987" height="552" alt="Screenshot (636)" src="https://github.com/user-attachments/assets/1541f539-adc3-44a3-90a3-71dd2c54dad7" />
+<img width="982" height="549" alt="Screenshot (637)" src="https://github.com/user-attachments/assets/2296214f-3c07-4db6-bbad-f8518f3fc9cf" />
+<img width="985" height="550" alt="Screenshot (638)" src="https://github.com/user-attachments/assets/50acbe7d-a993-426e-a158-d54d58f6270f" />
+
 
 # Video of the project is given below:
 
